@@ -1,0 +1,36 @@
+id_insumo,nombre,unidad_medida,costo_unitario,volumen_m3_unitario,dias_caducidad,tiempo_entrega_dias
+1,Pollo,libra,7.05,0.0045,5,2
+2,Arroz,libra,1.93,0.00045,365,5
+3,Frijol,libra,2.73,0.00045,365,5
+4,Tomate,libra,1.59,0.00068,7,1
+5,Cebolla,libra,1.25,0.00068,10,1
+6,Carne de Res,libra,11.36,0.0045,4,3
+7,Pescado,libra,13.64,0.0054,3,3
+8,Huevo,unidad,1.10,0.0001,21,2
+9,Leche,litro,10.00,0.001,15,2
+10,Pan,unidad,0.50,0.0005,3,1
+11,Papa,libra,1.80,0.00075,15,2
+12,Zanahoria,libra,1.50,0.00065,20,2
+13,Chile dulce,libra,2.10,0.00060,10,2
+14,Repollo,libra,1.20,0.0012,10,1
+15,Sal,libra,0.50,0.0004,730,10
+16,Azúcar,libra,1.80,0.00045,730,10
+17,Harina de Trigo,libra,2.00,0.00045,365,7
+18,Aceite vegetal,litro,10.50,0.001,180,5
+19,Manteca vegetal,libra,6.50,0.0009,180,5
+20,Spaghetti,libra,3.20,0.00045,365,7
+21,Lentejas,libra,3.00,0.00045,365,7
+22,Maíz,libra,1.60,0.0005,365,5
+23,Plátano,unidad,1.80,0.0009,5,1
+24,Manzana,unidad,3.00,0.0007,10,2
+25,Naranja,unidad,2.50,0.0009,15,2
+26,Agua pura,litro,1.50,0.001,730,2
+27,Café molido,libra,15.00,0.0004,365,10
+28,Lechuga,libra,2.20,0.0005,7,1
+29,Crema,litro,8.00,0.001,20,2
+30,Queso fresco,libra,9.00,0.0008,15,2
+31,Jamón,libra,12.00,0.0006,10,2
+32,Mantequilla,libra,10.00,0.0006,60,2
+33,Mayonesa,litro,18.00,0.001,180,5
+34,Ketchup,litro,14.00,0.001,365,5
+35,Avena,libra,3.00,0.00045,365,5

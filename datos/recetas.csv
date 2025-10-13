@@ -1,0 +1,39 @@
+id_platillo,nombre_platillo,id_insumo,cantidad
+101,Huevos Revueltos con Frijol y Plátano,8,2
+101,Huevos Revueltos con Frijol y Plátano,3,0.3
+101,Huevos Revueltos con Frijol y Plátano,23,1
+101,Huevos Revueltos con Frijol y Plátano,29,0.05
+102,Pollo Guisado con Arroz y Papas,1,0.5
+102,Pollo Guisado con Arroz y Papas,2,0.4
+102,Pollo Guisado con Arroz y Papas,11,0.3
+102,Pollo Guisado con Arroz y Papas,12,0.1
+103,Cena Ligera de Frijol y Queso,3,0.4
+103,Cena Ligera de Frijol y Queso,30,0.1
+104,Carne Asada con Ensalada de Repollo,6,0.6
+104,Carne Asada con Ensalada de Repollo,14,0.2
+104,Carne Asada con Ensalada de Repollo,33,0.05
+105,Avena con Leche y Fruta,35,0.2
+105,Avena con Leche y Fruta,9,0.25
+105,Avena con Leche y Fruta,24,0.5
+106,Ensalada de Lechuga y Vegetales,28,0.3
+106,Ensalada de Lechuga y Vegetales,4,0.2
+106,Ensalada de Lechuga y Vegetales,5,0.1
+107,Pescado Frito con Plátanos,7,0.6
+107,Pescado Frito con Plátanos,23,1
+108,Café con Pan y Mantequilla,27,0.05
+108,Café con Pan y Mantequilla,10,2
+108,Café con Pan y Mantequilla,32,0.05
+109,Spaghetti a la Boloñesa,20,0.3
+109,Spaghetti a la Boloñesa,6,0.4
+109,Spaghetti a la Boloñesa,4,0.1
+109,Spaghetti a la Boloñesa,34,0.1
+110,Sándwich de Jamón y Queso,10,2
+110,Sándwich de Jamón y Queso,31,0.2
+110,Sándwich de Jamón y Queso,30,0.1
+111,Lentejas Guisadas,21,0.4
+111,Lentejas Guisadas,12,0.1
+112,Filete de Res Encebollado,6,0.6
+112,Filete de Res Encebollado,5,0.2
+113,Salmón a la Plancha con Vegetales,7,0.6
+113,Salmón a la Plancha con Vegetales,13,0.2
+113,Salmón a la Plancha con Vegetales,28,0.2
